@@ -1,0 +1,120 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero -->
+<section id="inicio" class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-12 col-md-7 text-center text-md-start">
+                <h1 class="display-4">O café que turbina o seu código</h1>
+                <p class="lead">Mais energia, mais foco e mais linhas de código com o DevGrind, o combustível oficial dos programadores.</p>
+                <a href="#planos" class="btn btn-primary btn-lg">Conheça os Planos</a>
+            </div>
+            <div class="col-12 col-md-5 mt-4 mt-md-0">
+                <img src="~/img/cafe-pacote - Copia.jpg" alt="Café DevGrind" class="img-fluid rounded">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Diferenciais -->
+<section id="diferenciais" class="bg-light py-5 text-center">
+    <div class="container">
+        <h2 class="mb-5">Por que escolher o DevGrind?</h2>
+        <div class="row">
+            <div class="col-12 col-md-4 mb-4 mb-md-0">
+                <h4>Energia Extra</h4>
+                <p>Uma dose perfeita para manter sua mente afiada e seu código limpo.</p>
+            </div>
+            <div class="col-12 col-md-4 mb-4 mb-md-0">
+                <h4>Sabor Único</h4>
+                <p>Blend exclusivo de grãos selecionados para um sabor intenso e marcante.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h4>Assinatura Flexível</h4>
+                <p>Planos sob medida para acompanhar sua rotina de desenvolvimento.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Planos -->
+<section id="planos" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-5">Nossos Planos</h2>
+        <div class="row">
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header">Básico</div>
+                    <div class="card-body">
+                        <h5 class="card-title">R$29/mês</h5>
+                        <p class="card-text">Perfeito para quem quer energia extra nos estudos e projetos.</p>
+                        <a href="#" class="btn btn-primary">Assinar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card shadow-sm border-primary mb-3" style="width: 18rem;">
+                <div class="card-body">
+                    <div class="card-header bg-primary text-white">Pleno</div>
+                    <div class="card-body">
+                        <h5 class="card-title">R$59/mês</h5>
+                        <p class="card-text">O equilíbrio ideal entre sabor, energia e produtividade.</p>
+                        <a href="#" class="btn btn-primary">Assinar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-primary">
+                    <div class="card-header">Sênior</div>
+                    <div class="card-body">
+                        <h5 class="card-title">R$99/mês</h5>
+                        <p class="card-text">Para desenvolvedores que não param e precisam de energia máxima.</p>
+                        <a href="#" class="btn btn-primary">Assinar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-4">Entre em Contato</h2>
+        <p class="mb-4">Tem dúvidas ou sugestões? Fale com a gente clicando no botão abaixo.</p>
+        <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#contatoModal">Falar Conosco</button>
+    </div>
+</section>
+
+<!-- Modal de Contato -->
+<div class="modal fade" id="contatoModal" tabindex="-1" aria-labelledby="contatoModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="contatoModalLabel">Formulário de Contato</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail">
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" rows="3" placeholder="Digite sua mensagem"></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                <button type="button" class="btn btn-primary">Enviar</button>
+            </div>
+        </div>
+    </div>
+</div>
